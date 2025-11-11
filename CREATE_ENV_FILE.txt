@@ -1,0 +1,57 @@
+═══════════════════════════════════════════════════════════
+   HOW TO CREATE .env FILE
+═══════════════════════════════════════════════════════════
+
+METHOD 1: Using env-template.txt (Easiest!)
+
+1. In the backend folder, you'll see a file named:
+   "env-template.txt"
+
+2. Copy this file (Right-click → Copy)
+
+3. Paste it in the same folder (Right-click → Paste)
+
+4. Rename the copy to: .env
+   (Just type .env - the dot is important!)
+
+5. Open .env with Notepad
+
+6. Replace YOUR_MYSQL_PASSWORD_HERE with your actual MySQL password
+
+7. Save the file
+
+═══════════════════════════════════════════════════════════
+
+METHOD 2: Create Manually
+
+1. Open Notepad
+
+2. Copy and paste this:
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=YOUR_MYSQL_PASSWORD_HERE
+DB_NAME=movie_booking_db
+PORT=5000
+
+3. Replace YOUR_MYSQL_PASSWORD_HERE with your MySQL password
+
+4. Click File → Save As
+
+5. Navigate to: backend folder
+
+6. In "Save as type", select "All Files (*.*)"
+
+7. Type filename as: .env
+
+8. Click Save
+
+═══════════════════════════════════════════════════════════
+
+IMPORTANT:
+- The file MUST be named .env (with a dot at the start)
+- It MUST be in the backend folder
+- Replace YOUR_MYSQL_PASSWORD_HERE with your actual password
+
+═══════════════════════════════════════════════════════════
+
